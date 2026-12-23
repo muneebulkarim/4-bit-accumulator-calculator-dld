@@ -1,0 +1,35 @@
+# 50 MHz Onboard Clock
+NET "clk" LOC = "B8";
+
+# Pushbuttons (BTN0 = Step/Execute, BTN1 = Reset)
+NET "btn_step"  LOC = "B18";
+NET "btn_reset" LOC = "D18";
+
+# 4-bit Number Input Switches (SW0 - SW3)
+NET "sw_num<0>" LOC = "G18";
+NET "sw_num<1>" LOC = "H18";
+NET "sw_num<2>" LOC = "K18";
+NET "sw_num<3>" LOC = "K17";
+
+# 2-bit Command Switches (SW4 - SW5)
+NET "sw_cmd<0>" LOC = "L14";
+NET "sw_cmd<1>" LOC = "L13";
+
+# Overflow Indicator LED (LD0)
+NET "led_overflow" LOC = "J14";
+
+# 7-Segment Cathodes (a to g)
+NET "seg<0>" LOC = "L18"; # a
+NET "seg<1>" LOC = "F18"; # b
+NET "seg<2>" LOC = "D17"; # c
+NET "seg<3>" LOC = "D16"; # d
+NET "seg<4>" LOC = "G14"; # e
+NET "seg<5>" LOC = "J17"; # f
+NET "seg<6>" LOC = "H14"; # g
+
+# 7-Segment Anodes (Rightmost 2 active, leftmost 2 kept OFF)
+NET "an<0>" LOC = "F17";
+NET "an<1>" LOC = "H17";
+NET "an<2>" LOC = "C18";
+NET "an<3>" LOC = "F15";
+
